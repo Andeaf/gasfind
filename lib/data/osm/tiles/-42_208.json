@@ -1,1 +1,1 @@
-[{"id":"osm:n699612182","lat":52.138364,"lng":-10.270026,"name":"Texaco","brand":"Texaco","p":{},"cc":"IE"},{"id":"osm:w549199616","lat":52.140142,"lng":-10.291432,"brand":"Inver","p":{},"x":{"fuels":["diesel","e10"]},"cc":"IE"}]
+[{"id":"osm:n699612182","lat":52.138364,"lng":-10.270026,"name":"Texaco","brand":"Texaco","p":{},"cc":"IE"},{"id":"osm:w549199616","lat":52.140142,"lng":-10.291432,"name":"Inver","brand":"Inver","p":{},"x":{"fuels":["diesel","e10"]},"cc":"IE"}]
